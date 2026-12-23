@@ -1,0 +1,41 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Pretrained backbones (EfficientNet, ViT, etc.)
+timm>=0.9.12
+
+# Classical ML baselines
+scikit-learn>=1.3.2
+xgboost>=2.0.3
+
+# Hand-crafted feature extraction (GLCM/HOG texture descriptors)
+scikit-image>=0.22.0
+
+# Data handling
+numpy>=1.26.2
+pandas>=2.1.4
+
+# Image I/O and preprocessing (CLAHE, denoising, resizing)
+opencv-python>=4.9.0.80
+Pillow>=10.1.0
+
+# Explainability (Grad-CAM)
+grad-cam>=1.5.0
+
+# Calibration / metrics
+scipy>=1.11.4
+
+# Experiment logging and progress
+tqdm>=4.66.1
+
+# Plotting for ablation comparison tables/charts
+matplotlib>=3.8.2
+seaborn>=0.13.0
+
+# Config management
+pyyaml>=6.0.1
+
+# Optional: dataset/manifest utilities (CSV/JSON handling — already covered by pandas,
+# listed separately in case build_manifest.py uses these directly)
+jsonschema>=4.20.0
